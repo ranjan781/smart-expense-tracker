@@ -1,16 +1,18 @@
 {
-  "name": "nextjs_tailwind_shadcn_ts",
-  "version": "0.2.0",
+  "name": "smart-expense-tracker",
+  "version": "1.0.0",
   "private": true,
   "scripts": {
-    "dev": "NEXT_FORCE_NO_TURBOPACK=1 next dev -p 3000",
-    "build": "next build && cp -r .next/static .next/standalone/.next/ && cp -r public .next/standalone/",
-    "start": "NODE_ENV=production bun .next/standalone/server.js 2>&1 | tee server.log",
+    "dev": "next dev -p 3000",
+    "build": "next build",
+    "start": "next start",
     "lint": "eslint .",
+    "postinstall": "prisma generate || echo 'Prisma generate skipped'",
     "db:push": "prisma db push",
-    "db:generate": "prisma generate",
+    "db:generate": "prisma generate || echo 'Prisma generate skipped'",
     "db:migrate": "prisma migrate dev",
-    "db:reset": "prisma migrate reset"
+    "db:reset": "prisma migrate reset",
+    "vercel-build": "next build"
   },
   "dependencies": {
     "@dnd-kit/core": "^6.3.1",
