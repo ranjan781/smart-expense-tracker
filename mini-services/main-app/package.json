@@ -1,0 +1,7 @@
+{
+  "name": "main-app",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "cd /home/z/my-project && NODE_ENV=development exec node node_modules/next/dist/bin/next dev -p 3000"
+  }
+}

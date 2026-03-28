@@ -1,0 +1,24 @@
+[expense-server] Installing dependencies...
+bun install v1.3.10 (30e609e0)
+No packages! Deleted empty lockfile
+
+[28.00ms] done
+[expense-server] Running bun run dev...
+$ bun --hot index.ts
+Starting Expense Tracker...
+Server started with PID: 959
+Ready on http://localhost:3000ттип Failed to start server
+Error: listen EADDRINUSE: address already in use :::3000
+    at <unknown> (Error: listen EADDRINUSE: address already in use :::3000)
+    at new Promise (<anonymous>) {
+  code: 'EADDRINUSE',
+  errno: -98,
+  syscall: 'listen',
+  address: '::',
+  port: 3000
+}[?25h
+error: script "dev" was terminated by signal SIGTERM (Polite quit request)
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.12.1
+npm notice To update run: npm install -g npm@11.12.1
+npm notice
+error: script "dev" was terminated by signal SIGTERM (Polite quit request)

@@ -1,0 +1,8 @@
+{
+  "name": "expense-app",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "cd /home/z/my-project && exec next dev -p 3000"
+  },
+  "dependencies": {}
+}
